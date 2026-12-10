@@ -6,7 +6,7 @@
 <p><sub>RECRUITER SIGNAL BRIEF · shiningstar619</sub></p>
 <h1>punjakul phongparnich</h1>
 <h2>Backend or systems engineer</h2>
-<p>B.Eng. Agricultural Engineering. M.Eng. student, Chiang Mai University. Electronic nose for methane in rice paddies: Python, Rust, MOS sensors, applied ML.</p>
+<p>B.Eng. Agricultural Engineering, King Mongkut's Institute of Technology Ladkrabang (KMITL), 2024. M.Eng. student, Chiang Mai University. Electronic nose for methane in rice paddies: Python, Rust, MOS sensors, applied ML.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Thailand · Building at Chiang Mai University</sub></p>
 <p><a href="https://github.com/shiningstar619">GitHub</a></p>
@@ -28,7 +28,7 @@
 </tr>
 </table>
 
-<p><sub>B.Eng. Agricultural Engineering. M.Eng. student, Chiang Mai University. Electronic nose for methane in rice paddies: Python, Rust, MOS sensors, applied ML.</sub></p>
+<p><sub>B.Eng. Agricultural Engineering, King Mongkut's Institute of Technology Ladkrabang (KMITL), 2024. M.Eng. student, Chiang Mai University. Electronic nose for methane in rice paddies: Python, Rust, MOS sensors, applied ML.</sub></p>
 
 <h2>Proof at a glance</h2>
 
