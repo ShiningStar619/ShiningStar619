@@ -1,112 +1,46 @@
-<div align="center">
+# punjakul phongparnich
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · shiningstar619</sub></p>
-<h1>punjakul phongparnich</h1>
-<h2>Backend or systems engineer</h2>
-<p>B.Eng. Agricultural Engineering, King Mongkut's Institute of Technology Ladkrabang (KMITL), 2024. M.Eng. student, Chiang Mai University. Electronic nose for methane in rice paddies: Python, Rust, MOS sensors, applied ML.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Thailand · Building at Chiang Mai University</sub></p>
-<p><a href="https://github.com/shiningstar619">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/171113703?v=4" width="180" alt="punjakul phongparnich GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+Agricultural engineer and M.Eng. student at Chiang Mai University. I build a portable electronic nose that estimates methane concentration in rice-paddy air.
 
-<h2>What teams can evaluate quickly</h2>
+## Education
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Jupyter Notebook · Python · Shell</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 1 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>52 contributions · 27 active days</p></td>
-</tr>
-</table>
+**Master of Engineering, Agricultural Engineering** (in progress)  
+Chiang Mai University, Department of Mechanical Engineering  
+Thesis: *Application of an Electronic Nose for Evaluating Methane Gas Concentration in a Rice Paddy*
 
-<p><sub>B.Eng. Agricultural Engineering, King Mongkut's Institute of Technology Ladkrabang (KMITL), 2024. M.Eng. student, Chiang Mai University. Electronic nose for methane in rice paddies: Python, Rust, MOS sensors, applied ML.</sub></p>
+**Bachelor of Engineering, Agricultural Engineering** (2024)  
+King Mongkut's Institute of Technology Ladkrabang (KMITL)
 
-<h2>Proof at a glance</h2>
+## Research
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>52</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+Closed-chamber sampling with gas chromatography is the reference method for methane in a rice field. It is precise, and it is awkward to run often. My thesis treats a portable electronic nose as a lower-cost supplement for that monitoring problem, not as a certified measurement.
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shiningstar619"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=shiningstar619&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171113703%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=shiningstar619&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171113703%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="punjakul phongparnich GitHub proof metrics" />
-</picture></a>
-</p>
+The instrument estimates methane in parts per million from a metal-oxide sensor array, together with temperature, humidity, and pressure. Laboratory gas mixtures are used to calibrate the model. Field checks compare those estimates with paired chromatography samples. A reported concentration is a calibration estimate. It is not a legal reference value.
 
-<h2>Selected work</h2>
+## The instrument
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=shiningstar619&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171113703%3Fv%3D4&repos=shiningstar619%2FeNose_methane%2Cshiningstar619%2FShiningStar619%2Cshiningstar619%2Fcoding-project&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=shiningstar619&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171113703%3Fv%3D4&repos=shiningstar619%2FeNose_methane%2Cshiningstar619%2FShiningStar619%2Cshiningstar619%2Fcoding-project&v=recruiter-projects-1&mode=dark" width="100%" alt="punjakul phongparnich selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/ShiningStar619/eNose_methane">eNose_methane</a></h3>
-<p>ระบบ eNose บน Raspberry Pi สำหรับตรวจจับและประมาณความเข้มข้นก๊าซมีเทน (ppm) ด้วยอาเรย์เซ็นเซอร์ MOS + Machine Learning พร้อม GUI ควบคุมฮาร์ดแวร์ เก็บข้อมูล และอัปโหลดขึ้นค</p>
-<p><sub>Jupyter Notebook · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/ShiningStar619/eNose_methane">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+The public system, [eNose_methane](https://github.com/ShiningStar619/eNose_methane), runs on a Raspberry Pi.
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/ShiningStar619/ShiningStar619">ShiningStar619</a></h3><p>My GitHub profile</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/ShiningStar619/coding-project">coding-project</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-</tr>
-</table>
+- Gas signals are read through an ADS1263 converter from metal-oxide sensors, including a TGS2611, at about 100 Hz.
+- A BME280 records temperature, humidity, and pressure at about 10 Hz.
+- Relays operate four valves, a pump, a fan, and a heater.
+- An automatic sequence heats the sensors, records a baseline, mixes the sample, and measures. The same hardware can be driven by hand.
+- A Python interface (control, display, and settings) logs the run, filters it with a low-pass filter and a moving average, and estimates ppm with a linear regression model trained off the Pi.
 
-<h2>Technical toolkit</h2>
+A Rust reader for the same sensors is in progress on the bench. It is not in the public repository yet.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=shiningstar619&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171113703%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=shiningstar619&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171113703%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="punjakul phongparnich technology stack" />
-</picture>
-</p>
+## Skills
 
-<table width="100%">
-<tr>
-<td width="33%" align="center"><strong>Jupyter Notebook</strong><br /><sub>60% of public code</sub></td>
-<td width="33%" align="center"><strong>Python</strong><br /><sub>39% of public code</sub></td>
-<td width="33%" align="center"><strong>Shell</strong><br /><sub>2% of public code</sub></td>
-</tr>
-</table>
+**Instruments.** Python, Raspberry Pi, SPI, I2C, and GPIO, the ADS1263 and BME280, relay sequencing, and experiment logs.
 
-<h2>Consistency signal</h2>
+**Signals and models.** Jupyter, low-pass filtering, moving averages, feature extraction from baseline and measure windows, and scikit-learn linear regression.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=shiningstar619&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171113703%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=shiningstar619&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F171113703%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="punjakul phongparnich contribution activity" />
-</picture>
-</p>
+**Field context.** Closed-chamber sampling, prepared gas mixtures, and comparison with gas chromatography.
 
-<hr />
+## Selected work
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/shiningstar619">GitHub</a></td>
-</tr>
-</table>
+**[eNose_methane](https://github.com/ShiningStar619/eNose_methane)**  
+Raspberry Pi electronic nose for methane in ppm: sensor acquisition, an automatic sampling sequence, filtering, a hardware interface, and a deployed regression model.
 
-<p align="center"><sub>punjakul phongparnich · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shiningstar619">GitSkins</a></sub></p>
+**[coding-project](https://github.com/ShiningStar619/coding-project)**  
+Earlier laboratory code: electronic-nose experiments, a small computer-vision exercise, and a scale reader.
